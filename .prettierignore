@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Generated files
+*.generated.ts
+*.generated.tsx
+
+# Type definitions that shouldn't be formatted
+*.d.ts
+
+# Lingui locales (compiled messages and .po files)
+src/locales/
